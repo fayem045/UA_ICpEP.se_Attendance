@@ -256,7 +256,7 @@ export default function Attendance({ profile, onNavigate }) {
         ) : (
           <div className="table-scroll">
             <table className="table attendance-table data-table">
-              <thead><tr><th>Student</th><th>ID</th><th>Year Level</th><th>Status</th><th>Last updated</th><th>Actions</th></tr></thead>
+              <thead><tr><th>Student</th><th>ID</th><th>Year&Section</th><th>Status</th><th>Last updated</th><th>Actions</th></tr></thead>
               <tbody>
                 {visibleStudents.map((student) => {
                   const record = attendanceByStudent.get(student.id)

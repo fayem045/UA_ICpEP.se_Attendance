@@ -171,7 +171,7 @@ export default function Members({ profile, onNavigate }) {
               <input value={form.name} onChange={(event) => setForm((current) => ({ ...current, name: event.target.value }))} maxLength={160} required />
             </label>
             <label className="form-field form-field-wide">
-              <span>Year Level</span>
+              <span>Year Level and Section</span>
               <input value={form.yearLevel} onChange={(event) => setForm((current) => ({ ...current, yearLevel: event.target.value }))} maxLength={160} />
             </label>
             <div className="form-actions form-field-wide">
@@ -196,7 +196,7 @@ export default function Members({ profile, onNavigate }) {
         ) : !errorMessage && (
           <div className="table-scroll">
             <table className="table data-table">
-              <thead><tr><th>Student ID</th><th>Name</th><th>Year Level</th><th>Actions</th></tr></thead>
+              <thead><tr><th>Student ID</th><th>Name</th><th>Year&Section</th><th>Actions</th></tr></thead>
               <tbody>
                 {visibleMembers.map((member) => (
                   <tr key={member.id}>

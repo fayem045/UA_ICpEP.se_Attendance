@@ -71,7 +71,7 @@ export default function QRGenerator() {
           <input id="qr-name" value={name} onChange={(event) => setName(event.target.value)} maxLength={160} required />
         </div>
         <div className="qr-field">
-          <label htmlFor="qr-year-level">Year Level</label>
+          <label htmlFor="qr-year-level">Year Level and Section</label>
           <input id="qr-year-level" value={yearLevel} onChange={(event) => setYearLevel(event.target.value)} maxLength={160} />
         </div>
         <button className="neon-button primary qr-save" type="submit" disabled={isSaving}>

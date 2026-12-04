@@ -189,7 +189,7 @@ export default function StudentView({ profile }) {
           <form className="data-form" onSubmit={saveProfile}>
             <label className="form-field"><span>Student ID</span><input value={studentId} onChange={(event) => setStudentId(event.target.value)} maxLength={80} required /></label>
             <label className="form-field"><span>Full name</span><input value={fullName} onChange={(event) => setFullName(event.target.value)} maxLength={160} required /></label>
-            <label className="form-field form-field-wide"><span>Year Level</span><input value={yearLevel} onChange={(event) => setYearLevel(event.target.value)} maxLength={160} /></label>
+            <label className="form-field form-field-wide"><span>Year Level and Section</span><input value={yearLevel} onChange={(event) => setYearLevel(event.target.value)} maxLength={160} /></label>
             <button className="neon-button primary form-field-wide" type="submit" disabled={isSaving}>{isSaving ? 'Saving…' : 'Save profile'}</button>
           </form>
         </section>
