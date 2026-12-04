@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
+import { Users, CalendarDays, TrendingUp, Hourglass } from 'lucide-react'
 import NavBar from '../components/NavBar'
 import StatCard from '../components/StatCard'
 import QRGenerator from '../components/QRGenerator'
@@ -87,10 +88,10 @@ export default function Dashboard({ profile, onNavigate }) {
   }, [recentAttendance])
 
   const cards = [
-    { icon: '👥', value: stats.students, label: 'Total students', trend: 'Registered students' },
-    { icon: '📅', value: stats.eventsThisMonth, label: 'Events this month', trend: 'Scheduled events' },
-    { icon: '📈', value: stats.attendanceRate === null ? '—' : `${stats.attendanceRate}%`, label: 'Attendance rate', trend: 'Last 30 days' },
-    { icon: '⏳', value: stats.upcomingEvents, label: 'Upcoming events', trend: 'Next events' }
+    { icon: <Users size={24} />, value: stats.students, label: 'Total students', trend: 'Registered students' },
+    { icon: <CalendarDays size={24} />, value: stats.eventsThisMonth, label: 'Events this month', trend: 'Scheduled events' },
+    { icon: <TrendingUp size={24} />, value: stats.attendanceRate === null ? '—' : `${stats.attendanceRate}%`, label: 'Attendance rate', trend: 'Last 30 days' },
+    { icon: <Hourglass size={24} />, value: stats.upcomingEvents, label: 'Upcoming events', trend: 'Next events' }
   ]
 
   return (
