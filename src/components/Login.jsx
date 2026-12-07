@@ -130,7 +130,7 @@ export default function Login() {
     <main className={`login-page${isSignUp ? ' login-page--signup' : ''}`}>
       <section className="login-hero" aria-hidden="true">
         <div className="login__hero-text">
-          <p className="login-hero-kicker">ICpEP.UA CHAPTER</p>
+          <p className="login-hero-kicker">ICpEP.UA TraQR (IUTQ)</p>
           <h2 className="login__hero-title">
             {isSignUp ? <>YOUR JOURNEY<br />STARTS HERE.</> : <>SIGN IN TO BE ONE.<br />Secure Your Spot!</>}
           </h2>

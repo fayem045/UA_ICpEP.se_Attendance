@@ -1,6 +1,6 @@
 # ICpEP Attendance QR
 
-Attendance management app for the ICpEP.UA Chapter. Admins can manage members and events, record attendance by scanner or manually, and export reports. Students can sign in with a university account, complete their profile, view chapter events, and display a permanent attendance QR.
+Attendance management app for ICpEP.UA TraQR (IUTQ). Admins can manage members and events, record attendance by scanner or manually, and export reports. Students can sign in with a university account, complete their profile, view chapter events, and display a permanent attendance QR.
 
 ## Features
 

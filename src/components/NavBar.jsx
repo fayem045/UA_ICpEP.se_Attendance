@@ -40,11 +40,11 @@ export default function NavBar({
 
   return (
     <header className="top-nav app-shell-nav">
-      <a className="brand" href="#dashboard" onClick={(event) => navigate(event, 'dashboard')} aria-label="ICpEP.UA Chapter dashboard">
+      <a className="brand" href="#dashboard" onClick={(event) => navigate(event, 'dashboard')} aria-label="ICpEP.UA TraQR (IUTQ) Attendance Dashboard">
         <img id="brand-logo" src={logo} alt="ICpEP logo" />
         <span>
           <span className="title">{chapter}</span>
-          <span className="brand-subtitle">Computer Engineering Chapter</span>
+          <span className="brand-subtitle">ICpEP.UA TraQR (IUTQ)</span>
         </span>
       </a>
 
